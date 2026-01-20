@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small helpers */
+html, body, #root { height: 100%; }
+body { @apply bg-gray-50 text-gray-800; transition: background-color .3s, color .3s; }
+.dark body { @apply bg-gray-900 text-gray-100; }
